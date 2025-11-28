@@ -1,5 +1,3 @@
-# Getting Started
-
 Prerequisites (Windows):
 - Visual Studio 2022 or later with C++ workload, or another supported MSVC toolset.
 - CMake (installed or available via Visual Studio).
@@ -26,4 +24,4 @@ Run the executable:
 ```
 
 ### Notes:
--assets/ is copied into the build output by the CMake POST_BUILD step so the executable can find assets at runtime.
+- `assets/` is copied into the build output by the CMake POST_BUILD step so the executable can find assets at runtime.
